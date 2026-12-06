@@ -154,4 +154,11 @@
     <string name="last_opened">Last opened %1$s</string>
     <!-- game_day: a game on now, in the race panel. -->
     <string name="game_live">Live now</string>
+    <!-- clear_memory: the top-bar button that frees RAM by stopping background apps. memory_cleared: %1$d is the free
+         memory afterwards in MB, %2$d how much was freed in MB. -->
+    <!-- uninstall: a row in the long-press menu of an app; opens the system's own confirmation. -->
+    <string name="uninstall">Uninstall</string>
+    <string name="clear_memory">Clear memory</string>
+    <string name="clearing_memory">Clearing memory…</string>
+    <string name="memory_cleared">Memory cleared: %1$d MB free (+%2$d MB)</string>
 </resources>

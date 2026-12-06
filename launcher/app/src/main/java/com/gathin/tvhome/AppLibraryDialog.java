@@ -548,6 +548,10 @@ final class AppLibraryDialog {
                 Toast.makeText(activity, activity.getString(R.string.cant_open, label(app)), Toast.LENGTH_SHORT).show();
             }
         });
+        if (Uninstall.allowed(activity, pkg)) addAction(rows, R.string.uninstall, () -> {
+            close();
+            Uninstall.start(activity, pkg);
+        });
         int menuWidth = dp(220);
         for (int i = 0; i < rows.getChildCount(); i++) {
             TextView title = rows.getChildAt(i).findViewById(R.id.title);
